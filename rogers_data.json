@@ -1,0 +1,257 @@
+{
+  "bills": [
+    {
+      "date": "March 14, 2026",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000021"
+    },
+    {
+      "date": "February 28, 2026",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: March 22, 2026",
+      "reference": "-"
+    },
+    {
+      "date": "February 11, 2026",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000020"
+    },
+    {
+      "date": "January 28, 2026",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: February 19, 2026",
+      "reference": "-"
+    },
+    {
+      "date": "January 11, 2026",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000019"
+    },
+    {
+      "date": "December 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: January 19, 2026",
+      "reference": "-"
+    },
+    {
+      "date": "December 12, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000018"
+    },
+    {
+      "date": "November 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: December 20, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "November 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000017"
+    },
+    {
+      "date": "October 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: November 19, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "October 12, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000016"
+    },
+    {
+      "date": "September 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: October 20, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "September 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000015"
+    },
+    {
+      "date": "August 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: September 19, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "August 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000014"
+    },
+    {
+      "date": "July 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: August 19, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "July 12, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000013"
+    },
+    {
+      "date": "June 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: July 12, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "June 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000012"
+    },
+    {
+      "date": "May 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: June 11, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "May 12, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000011"
+    },
+    {
+      "date": "April 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: May 12, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "April 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000010"
+    },
+    {
+      "date": "March 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: April 11, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "March 14, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000009"
+    },
+    {
+      "date": "February 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: March 14, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "February 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000008"
+    },
+    {
+      "date": "January 28, 2025",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: February 11, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "January 11, 2025",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000007"
+    },
+    {
+      "date": "December 28, 2024",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: January 11, 2025",
+      "reference": "-"
+    },
+    {
+      "date": "December 13, 2024",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000006"
+    },
+    {
+      "date": "November 28, 2024",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: December 13, 2024",
+      "reference": "-"
+    },
+    {
+      "date": "November 11, 2024",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000005"
+    },
+    {
+      "date": "October 28, 2024",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: November 11, 2024",
+      "reference": "-"
+    },
+    {
+      "date": "October 12, 2024",
+      "type": "Paid",
+      "amount": 50.84,
+      "details": "Payment from your Credit Card was successful",
+      "reference": "1000004"
+    },
+    {
+      "date": "September 28, 2024",
+      "type": "Bill",
+      "amount": 50.84,
+      "details": "Payment required by: October 12, 2024",
+      "reference": "-"
+    }
+  ],
+  "scraped_at": "2026-03-15T22:45:52.892265"
+}

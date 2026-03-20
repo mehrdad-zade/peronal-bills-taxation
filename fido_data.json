@@ -1,0 +1,1336 @@
+{
+  "account_number": "000000000",
+  "current_bill": {
+    "period_label": "$163.63 - February 28, 2026",
+    "period_date": "February 28, 2026",
+    "period_total": 163.63,
+    "subscribers": [
+      {
+        "name": "Account Holder 1",
+        "phone": "416-555-0001",
+        "plan": null,
+        "charges": [
+          {
+            "description": "Monthly charges 70GB, Talk & Text - Entry",
+            "amount": 40.0,
+            "type": "debit"
+          },
+          {
+            "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+            "amount": 18.7,
+            "type": "debit"
+          },
+          {
+            "description": "HST (000000000): $7.63",
+            "amount": 7.63,
+            "type": "debit"
+          }
+        ],
+        "hst": 7.63,
+        "subtotal": 66.33
+      },
+      {
+        "name": "Account Holder 2",
+        "phone": "416-555-0002",
+        "plan": null,
+        "charges": [
+          {
+            "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+            "amount": 35.0,
+            "type": "debit"
+          },
+          {
+            "description": "Usage summary",
+            "amount": 0.0,
+            "type": "debit"
+          },
+          {
+            "description": "HST (000000000): $4.55",
+            "amount": 4.55,
+            "type": "debit"
+          }
+        ],
+        "hst": 4.55,
+        "subtotal": 39.55
+      },
+      {
+        "name": "Account Holder 3",
+        "phone": "416-555-0003",
+        "plan": null,
+        "charges": [
+          {
+            "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+            "amount": -3.63,
+            "type": "credit"
+          },
+          {
+            "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+            "amount": 1.1,
+            "type": "debit"
+          },
+          {
+            "description": "HST (000000000): -$0.33",
+            "amount": -0.33,
+            "type": "credit"
+          },
+          {
+            "description": "Additional charges and credits after applicable taxes Finance...",
+            "amount": 60.61,
+            "type": "debit"
+          }
+        ],
+        "hst": -0.33,
+        "subtotal": 57.75
+      }
+    ],
+    "grand_total": 163.63,
+    "grand_total_hst": 11.85,
+    "previous_balance": 0.0
+  },
+  "periods": [
+    {
+      "period_label": "$163.63 - February 28, 2026",
+      "period_date": "February 28, 2026",
+      "period_total": 163.63,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 18.7,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $7.63",
+              "amount": 7.63,
+              "type": "debit"
+            }
+          ],
+          "hst": 7.63,
+          "subtotal": 66.33
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 1.1,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): -$0.33",
+              "amount": -0.33,
+              "type": "credit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": -0.33,
+          "subtotal": 57.75
+        }
+      ],
+      "grand_total": 163.63,
+      "grand_total_hst": 11.85,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$177.42 - January 28, 2026",
+      "period_date": "January 28, 2026",
+      "period_total": 177.42,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "One-time Charges and Credits Fido Roam - U.S., Fido Roam - U....",
+              "amount": 112.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $14.09",
+              "amount": 14.09,
+              "type": "debit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": 14.09,
+          "subtotal": 183.07
+        }
+      ],
+      "grand_total": 177.42,
+      "grand_total_hst": 23.84,
+      "previous_balance": -90.4
+    },
+    {
+      "period_label": "$213.58 - December 28, 2025",
+      "period_date": "December 28, 2025",
+      "period_total": 213.58,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "One-time Charges and Credits Fido Roam - U.S., Fido Roam - U....",
+              "amount": 64.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $7.85",
+              "amount": 7.85,
+              "type": "debit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": 7.85,
+          "subtotal": 128.83
+        }
+      ],
+      "grand_total": 213.58,
+      "grand_total_hst": 17.6,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$224.28 - November 28, 2025",
+      "period_date": "November 28, 2025",
+      "period_total": 224.28,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "One-time Charges and Credits Caribbean Travel Pass 14 Day - e...",
+              "amount": 70.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $8.63",
+              "amount": 8.63,
+              "type": "debit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": 8.63,
+          "subtotal": 135.61
+        }
+      ],
+      "grand_total": 224.28,
+      "grand_total_hst": 18.38,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$151.78 - October 28, 2025",
+      "period_date": "October 28, 2025",
+      "period_total": 151.78,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 9.15,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $0.90",
+              "amount": 0.9,
+              "type": "debit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": 0.9,
+          "subtotal": 67.03
+        }
+      ],
+      "grand_total": 151.78,
+      "grand_total_hst": 10.65,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$359.27 - September 28, 2025",
+      "period_date": "September 28, 2025",
+      "period_total": 359.27,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 1.1,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.34",
+              "amount": 5.34,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.34,
+          "subtotal": 46.44
+        },
+        {
+          "name": "Account Holder 2",
+          "phone": "416-555-0002",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 40GB, Talk & Text - BYOP, Credit: Automatic P...",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "40GB, Talk & Text - BYOP was added on September 05, 2025. Bonus 10GB/month was added on September 05, 2025. Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "One-time Charges and Credits 40GB, Talk & Text - BYOP, Credit...",
+              "amount": 108.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $18.59",
+              "amount": 18.59,
+              "type": "debit"
+            }
+          ],
+          "hst": 18.59,
+          "subtotal": 161.59
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 90GB, Talk & Text - Plus, Credit: Automatic P...",
+              "amount": -3.63,
+              "type": "credit"
+            },
+            {
+              "description": "You made changes to your service this month. Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "One-time Charges and Credits 90GB, Talk & Text - Plus, Credit...",
+              "amount": 83.84,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $10.42",
+              "amount": 10.42,
+              "type": "debit"
+            },
+            {
+              "description": "Additional charges and credits after applicable taxes Finance...",
+              "amount": 60.61,
+              "type": "debit"
+            }
+          ],
+          "hst": 10.42,
+          "subtotal": 151.24
+        }
+      ],
+      "grand_total": 359.27,
+      "grand_total_hst": 34.35,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$90.40 - August 28, 2025",
+      "period_date": "August 28, 2025",
+      "period_total": 90.4,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        }
+      ],
+      "grand_total": 90.4,
+      "grand_total_hst": 10.4,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$95.37 - July 28, 2025",
+      "period_date": "July 28, 2025",
+      "period_total": 95.37,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 4.4,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.77",
+              "amount": 5.77,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.77,
+          "subtotal": 50.17
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        }
+      ],
+      "grand_total": 95.37,
+      "grand_total_hst": 10.97,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$80.45 - June 28, 2025",
+      "period_date": "June 28, 2025",
+      "period_total": 80.45,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.20",
+              "amount": 5.2,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.2,
+          "subtotal": 45.2
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 40.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 1.1,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.34",
+              "amount": 5.34,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.34,
+          "subtotal": 46.44
+        }
+      ],
+      "grand_total": 80.45,
+      "grand_total_hst": 10.54,
+      "previous_balance": -11.19
+    },
+    {
+      "period_label": "$90.29 - May 28, 2025",
+      "period_date": "May 28, 2025",
+      "period_total": 90.29,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "You have an important message for this service.View message(s) Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "You have an important message for this service.View message(s) Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 9.9,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.84",
+              "amount": 5.84,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.84,
+          "subtotal": 50.74
+        }
+      ],
+      "grand_total": 90.29,
+      "grand_total_hst": 10.39,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$90.29 - April 28, 2025",
+      "period_date": "April 28, 2025",
+      "period_total": 90.29,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 9.9,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.84",
+              "amount": 5.84,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.84,
+          "subtotal": 50.74
+        }
+      ],
+      "grand_total": 90.29,
+      "grand_total_hst": 10.39,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$79.10 - March 28, 2025",
+      "period_date": "March 28, 2025",
+      "period_total": 79.1,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        }
+      ],
+      "grand_total": 79.1,
+      "grand_total_hst": 9.1,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$144.08 - February 28, 2025",
+      "period_date": "February 28, 2025",
+      "period_total": 144.08,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 57.5,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $12.03",
+              "amount": 12.03,
+              "type": "debit"
+            }
+          ],
+          "hst": 12.03,
+          "subtotal": 104.53
+        }
+      ],
+      "grand_total": 144.08,
+      "grand_total_hst": 16.58,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$80.23 - January 28, 2025",
+      "period_date": "January 28, 2025",
+      "period_total": 80.23,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 1.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.68",
+              "amount": 4.68,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.68,
+          "subtotal": 40.68
+        }
+      ],
+      "grand_total": 80.23,
+      "grand_total_hst": 9.23,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$100.57 - December 28, 2024",
+      "period_date": "December 28, 2024",
+      "period_total": 100.57,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 19.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $7.02",
+              "amount": 7.02,
+              "type": "debit"
+            }
+          ],
+          "hst": 7.02,
+          "subtotal": 61.02
+        }
+      ],
+      "grand_total": 100.57,
+      "grand_total_hst": 11.57,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$83.62 - November 28, 2024",
+      "period_date": "November 28, 2024",
+      "period_total": 83.62,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 4.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.07",
+              "amount": 5.07,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.07,
+          "subtotal": 44.07
+        }
+      ],
+      "grand_total": 83.62,
+      "grand_total_hst": 9.62,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$88.14 - October 28, 2024",
+      "period_date": "October 28, 2024",
+      "period_total": 88.14,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 8.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $5.59",
+              "amount": 5.59,
+              "type": "debit"
+            }
+          ],
+          "hst": 5.59,
+          "subtotal": 48.59
+        }
+      ],
+      "grand_total": 88.14,
+      "grand_total_hst": 10.14,
+      "previous_balance": 0.0
+    },
+    {
+      "period_label": "$82.49 - September 28, 2024",
+      "period_date": "September 28, 2024",
+      "period_total": 82.49,
+      "subscribers": [
+        {
+          "name": "Account Holder 1",
+          "phone": "416-555-0001",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary",
+              "amount": 0.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.55",
+              "amount": 4.55,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.55,
+          "subtotal": 39.55
+        },
+        {
+          "name": "Account Holder 3",
+          "phone": "416-555-0003",
+          "plan": null,
+          "charges": [
+            {
+              "description": "Monthly charges 70GB, Talk & Text - Entry",
+              "amount": 35.0,
+              "type": "debit"
+            },
+            {
+              "description": "Usage summary Long Distance Charges (Overage/Pay-Per-Use)",
+              "amount": 3.0,
+              "type": "debit"
+            },
+            {
+              "description": "HST (000000000): $4.94",
+              "amount": 4.94,
+              "type": "debit"
+            }
+          ],
+          "hst": 4.94,
+          "subtotal": 42.94
+        }
+      ],
+      "grand_total": 82.49,
+      "grand_total_hst": 9.49,
+      "previous_balance": 0.0
+    }
+  ],
+  "scraped_at": "2026-03-15T22:49:08.095856"
+}

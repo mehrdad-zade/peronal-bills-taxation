@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bills Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a0f1e;
+      --surface:   #111827;
+      --surface2:  #1a2236;
+      --border:    #1f2d45;
+      --border2:   #2a3a55;
+      --muted:     #5a7090;
+      --text:      #dce8f8;
+      --text-soft: #8da8c8;
+      --accent:    #4f8ef7;
+      --accent2:   #6366f1;
+      --green:     #22c55e;
+      --green-dim: #166534;
+      --teal:      #14b8a6;
+      --purple:    #a78bfa;
+      --red:       #f87171;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+      font-size: 14px;
+      min-height: 100vh;
+    }
+
+    /* ── Layout ── */
+    .shell { max-width: 1300px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* ── Header ── */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .header-left { display: flex; align-items: center; gap: 1rem; }
+    .logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .header h1 {
+      font-size: 1.3rem; font-weight: 700; letter-spacing: -.01em;
+      color: var(--text);
+    }
+    .header-meta { font-size: .78rem; color: var(--muted); margin-top: .1rem; }
+
+    /* ── Tabs ── */
+    .tabs {
+      display: flex;
+      gap: .25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: .3rem;
+      margin-bottom: 2rem;
+      width: fit-content;
+    }
+    .tab-btn {
+      display: flex; align-items: center; gap: .5rem;
+      padding: .5rem 1.1rem;
+      background: transparent;
+      border: none;
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: .85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .18s ease;
+      white-space: nowrap;
+    }
+    .tab-btn .tab-icon { font-size: 1rem; }
+    .tab-btn:hover { color: var(--text); background: var(--surface2); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff;
+      box-shadow: 0 2px 12px rgba(79,142,247,.35);
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    /* ── Section heading ── */
+    .section-title {
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .card-header {
+      padding: .9rem 1.25rem;
+      font-weight: 600;
+      font-size: .9rem;
+      background: var(--surface2);
+      border-bottom: 1px solid var(--border);
+    }
+    .card-body { padding: 1.25rem; }
+
+    /* ── Stat cards ── */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: .85rem;
+      margin-bottom: 1.5rem;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+    .stat-label { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; margin-bottom: .5rem; }
+    .stat-value { font-size: 1.65rem; font-weight: 700; color: var(--text); line-height: 1; }
+    .stat-value.sm { font-size: 1rem; }
+
+    /* ── Mortgage cards ── */
+    .mortgage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .mortgage-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .mortgage-card-header {
+      padding: 1.1rem 1.4rem;
+      background: var(--surface2);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+    .mortgage-icon {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: linear-gradient(135deg, var(--teal), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: .95rem; flex-shrink: 0;
+    }
+    .mortgage-name { font-weight: 600; font-size: .95rem; }
+    .mortgage-rate {
+      margin-left: auto;
+      font-size: .78rem;
+      font-weight: 600;
+      padding: .25rem .65rem;
+      background: rgba(20,184,166,.15);
+      border: 1px solid rgba(20,184,166,.3);
+      border-radius: 20px;
+      color: var(--teal);
+    }
+    .mortgage-body { padding: 1.2rem 1.4rem; }
+    .mortgage-total {
+      display: flex; align-items: baseline; gap: .5rem;
+      margin-bottom: 1.2rem;
+    }
+    .mortgage-total-amount { font-size: 2.2rem; font-weight: 700; color: var(--text); line-height: 1; }
+    .mortgage-total-label { font-size: .78rem; color: var(--muted); }
+    .mortgage-breakdown { display: flex; flex-direction: column; gap: .5rem; }
+    .breakdown-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .55rem .75rem;
+      background: var(--surface2);
+      border-radius: 8px;
+    }
+    .breakdown-row.highlight {
+      background: rgba(79,142,247,.1);
+      border: 1px solid rgba(79,142,247,.2);
+    }
+    .breakdown-key { color: var(--text-soft); font-size: .85rem; display: flex; align-items: center; gap: .4rem; }
+    .breakdown-key .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .breakdown-val { font-weight: 600; font-size: .88rem; }
+    .progress-bar-wrap { margin-top: 1rem; }
+    .progress-label { display: flex; justify-content: space-between; font-size: .72rem; color: var(--muted); margin-bottom: .35rem; }
+    .progress-track { height: 5px; background: var(--border2); border-radius: 10px; overflow: hidden; }
+    .progress-fill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+
+    /* ── Tables ── */
+    .table-wrap { border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; }
+    thead th {
+      background: var(--surface2);
+      color: var(--muted);
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      padding: .75rem 1rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: .7rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+      color: var(--text);
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: rgba(255,255,255,.03); }
+    .text-right { text-align: right; }
+    .text-muted-sm { color: var(--text-soft); font-size: .82rem; }
+    .fw-semi { font-weight: 600; }
+
+    /* ── Two-column layout ── */
+    .two-col { display: grid; grid-template-columns: 1fr 2fr; gap: 1.25rem; align-items: start; }
+    @media (max-width: 768px) {
+      .two-col { grid-template-columns: 1fr; }
+      .mortgage-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ── Pill badge ── */
+    .pill {
+      display: inline-block;
+      padding: .2rem .6rem;
+      border-radius: 20px;
+      font-size: .72rem;
+      font-weight: 600;
+    }
+    .pill-count { background: var(--surface2); border: 1px solid var(--border2); color: var(--text-soft); }
+
+    /* ── Scrollable table body ── */
+    .tbl-scroll { max-height: 520px; overflow-y: auto; }
+    .tbl-scroll::-webkit-scrollbar { width: 5px; }
+    .tbl-scroll::-webkit-scrollbar-track { background: transparent; }
+    .tbl-scroll::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 10px; }
+    .tbl-scroll thead th { position: sticky; top: 0; z-index: 1; }
+
+    /* ── Error banner ── */
+    .error-banner {
+      background: rgba(248,113,113,.1);
+      border: 1px solid rgba(248,113,113,.3);
+      color: var(--red);
+      border-radius: 10px;
+      padding: .85rem 1.1rem;
+      margin-bottom: 1.5rem;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+
+  <!-- ── Header ─────────────────────────────────────────── -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">💰</div>
+      <div>
+        <h1>Bills Dashboard</h1>
+        <div class="header-meta" id="scraped-at"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Tabs ──────────────────────────────────────────── -->
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="mortgages" role="tab">
+      <span class="tab-icon">🏠</span> Mortgages
+    </button>
+    <button class="tab-btn" data-tab="rogers" role="tab">
+      <span class="tab-icon">📡</span> Rogers Internet
+    </button>
+    <button class="tab-btn" data-tab="fido" role="tab">
+      <span class="tab-icon">📱</span> Fido Mobile
+    </button>
+  </div>
+
+  <div id="error-banner" class="error-banner"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       TAB: Mortgages
+  ══════════════════════════════════════════════════════ -->
+  <div class="tab-pane active" id="tab-mortgages">
+    <p class="section-title">Properties</p>
+    <div class="mortgage-grid" id="mortgage-cards"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       TAB: Rogers Internet
+  ══════════════════════════════════════════════════════ -->
+  <div class="tab-pane" id="tab-rogers">
+
+    <!-- Stats row -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Paid</div>
+        <div class="stat-value" id="stat-total">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Payments</div>
+        <div class="stat-value" id="stat-months">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Avg / Month</div>
+        <div class="stat-value" id="stat-avg">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Date Range</div>
+        <div class="stat-value sm" id="stat-range">—</div>
+      </div>
+    </div>
+
+    <!-- Annual + History tables -->
+    <div class="two-col">
+
+      <!-- Annual totals -->
+      <div>
+        <p class="section-title">Annual Totals</p>
+        <div class="table-wrap">
+          <table id="tbl-annual">
+            <thead><tr><th>Year</th><th class="text-right">Amount</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Payment history -->
+      <div>
+        <p class="section-title" style="display:flex;align-items:center;justify-content:space-between">
+          Payment History
+          <span class="pill pill-count" id="row-count"></span>
+        </p>
+        <div class="table-wrap tbl-scroll">
+          <table id="tbl-monthly">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th class="text-right">Amount</th>
+                <th>Type</th>
+                <th>Details</th>
+                <th>Reference</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div><!-- /tab-rogers -->
+
+  <!-- ══════════════════════════════════════════════════════
+       TAB: Fido Mobile
+  ══════════════════════════════════════════════════════ -->
+  <div class="tab-pane" id="tab-fido">
+
+    <!-- Stats row -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Account</div>
+        <div class="stat-value sm" id="fido-account">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Current Bill</div>
+        <div class="stat-value" id="fido-stat-current">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Periods</div>
+        <div class="stat-value" id="fido-stat-count">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">HST (current)</div>
+        <div class="stat-value" id="fido-stat-hst">—</div>
+      </div>
+    </div>
+
+    <!-- Monthly breakdown pivot table -->
+    <p class="section-title" style="display:flex;align-items:center;justify-content:space-between;margin-top:1.5rem">
+      Monthly Breakdown by Line
+      <span class="pill pill-count" id="fido-row-count"></span>
+    </p>
+    <div class="table-wrap tbl-scroll">
+      <table id="tbl-fido-pivot">
+        <thead><tr id="fido-pivot-head"></tr></thead>
+        <tbody id="fido-pivot-body"></tbody>
+        <tfoot id="fido-pivot-foot"></tfoot>
+      </table>
+    </div>
+
+    <!-- Current bill charge detail cards -->
+    <p class="section-title" style="margin-top:2rem">Current Bill — Charge Detail</p>
+    <div id="fido-charge-cards"></div>
+
+  </div><!-- /tab-fido -->
+
+</div><!-- /shell -->
+
+<script>
+const CAD = new Intl.NumberFormat('en-CA', { style: 'currency', currency: 'CAD' });
+
+// ── Tab switching ──────────────────────────────────────────────────────────
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+// ── Date helpers ──────────────────────────────────────────────────────────
+function parseDate(s) {
+  if (!s) return null;
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return new Date(s + 'T12:00:00');
+  const m = s.match(/(\w+)\s+(\d{1,2}),?\s+(\d{4})/);
+  if (m) return new Date(`${m[1]} ${m[2]}, ${m[3]}`);
+  const d = new Date(s);
+  return isNaN(d) ? null : d;
+}
+function fmtFull(s) {
+  const d = parseDate(s);
+  return d ? d.toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric' }) : s;
+}
+function fmtMonth(s) {
+  const d = parseDate(s);
+  return d ? d.toLocaleDateString('en-CA', { year: 'numeric', month: 'short' }) : s;
+}
+
+// ── Rogers billing ────────────────────────────────────────────────────────
+async function loadRogers() {
+  const res  = await fetch('/api/bills');
+  const data = await res.json();
+
+  if (data.error && !data.bills?.length) {
+    showError(data.error); return;
+  }
+  if (data.scraped_at) {
+    document.getElementById('scraped-at').textContent =
+      'Last updated ' + new Date(data.scraped_at).toLocaleString('en-CA');
+  }
+
+  const bills = (data.bills || []).slice().sort((a, b) => {
+    const da = parseDate(a.date), db = parseDate(b.date);
+    return (da || 0) - (db || 0);
+  });
+  if (!bills.length) { showError('No billing records found.'); return; }
+
+  const total = bills.reduce((s, b) => s + b.amount, 0);
+  document.getElementById('stat-total').textContent  = CAD.format(total);
+  document.getElementById('stat-months').textContent = bills.length;
+  document.getElementById('stat-avg').textContent    = CAD.format(total / bills.length);
+  document.getElementById('stat-range').textContent  =
+    fmtMonth(bills[0].date) + ' – ' + fmtMonth(bills[bills.length - 1].date);
+
+  const annual = {};
+  for (const b of bills) {
+    const d = parseDate(b.date);
+    const yr = d ? d.getFullYear() : '?';
+    annual[yr] = (annual[yr] || 0) + b.amount;
+  }
+  const annualTbody = document.querySelector('#tbl-annual tbody');
+  Object.entries(annual).sort().forEach(([yr, amt]) => {
+    const tr = annualTbody.insertRow();
+    tr.innerHTML = `<td>${yr}</td><td class="text-right fw-semi">${CAD.format(amt)}</td>`;
+  });
+
+  const monthTbody = document.querySelector('#tbl-monthly tbody');
+  document.getElementById('row-count').textContent = bills.length + ' records';
+  [...bills].reverse().forEach(b => {
+    const tr = monthTbody.insertRow();
+    tr.innerHTML = `
+      <td class="fw-semi">${fmtFull(b.date)}</td>
+      <td class="text-right fw-semi" style="color:var(--accent)">${CAD.format(b.amount)}</td>
+      <td class="text-muted-sm">${b.type || ''}</td>
+      <td class="text-muted-sm">${b.details || ''}</td>
+      <td class="text-muted-sm">${b.reference || ''}</td>`;
+  });
+}
+
+// ── Mortgages ────────────────────────────────────────────────────────────
+async function loadMortgages() {
+  const mortgages = await fetch('/api/mortgages').then(r => r.json());
+  const container = document.getElementById('mortgage-cards');
+
+  mortgages.forEach(m => {
+    const principal  = m.monthly_payment - m.interest;
+    const hasMaint   = m.maintenance_fee != null;
+    const totalMonthly = hasMaint ? m.monthly_payment + m.maintenance_fee : m.monthly_payment;
+    const intPct     = Math.round((m.interest / m.monthly_payment) * 100);
+
+    const el = document.createElement('div');
+    el.className = 'mortgage-card';
+    el.innerHTML = `
+      <div class="mortgage-card-header">
+        <div class="mortgage-icon">🏠</div>
+        <div class="mortgage-name">${m.name}</div>
+        <div class="mortgage-rate">${m.rate.toFixed(1)}%</div>
+      </div>
+      <div class="mortgage-body">
+        <div class="mortgage-total">
+          <span class="mortgage-total-amount">${CAD.format(totalMonthly)}</span>
+          <span class="mortgage-total-label">/ month</span>
+        </div>
+        <div class="mortgage-breakdown">
+          <div class="breakdown-row">
+            <span class="breakdown-key">
+              <span class="dot" style="background:var(--accent)"></span>
+              Principal
+            </span>
+            <span class="breakdown-val">${CAD.format(principal)}</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-key">
+              <span class="dot" style="background:var(--red)"></span>
+              Interest
+            </span>
+            <span class="breakdown-val">${CAD.format(m.interest)}</span>
+          </div>
+          ${hasMaint ? `
+          <div class="breakdown-row">
+            <span class="breakdown-key">
+              <span class="dot" style="background:var(--purple)"></span>
+              Maintenance Fee
+            </span>
+            <span class="breakdown-val">${CAD.format(m.maintenance_fee)}</span>
+          </div>` : ''}
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-label">
+            <span>Principal ${100 - intPct}%</span>
+            <span>Interest ${intPct}%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:${100 - intPct}%"></div>
+          </div>
+        </div>
+      </div>`;
+    container.appendChild(el);
+  });
+}
+
+function showError(msg) {
+  const el = document.getElementById('error-banner');
+  el.textContent = msg;
+  el.style.display = 'block';
+}
+
+// ── Fido billing ──────────────────────────────────────────────────────────
+async function loadFido() {
+  const res  = await fetch('/api/fido');
+  const data = await res.json();
+
+  if (data.error && !data.periods?.length) {
+    document.getElementById('fido-account').textContent = 'No data — run scraper';
+    return;
+  }
+
+  document.getElementById('fido-account').textContent = data.account_number || '—';
+
+  const bill = data.current_bill || {};
+  const currentTotal = bill.grand_total ?? bill.period_total;
+  if (currentTotal != null)
+    document.getElementById('fido-stat-current').textContent = CAD.format(currentTotal);
+  if (bill.grand_total_hst != null)
+    document.getElementById('fido-stat-hst').textContent = CAD.format(bill.grand_total_hst);
+
+  const periods = data.periods || [];
+  document.getElementById('fido-stat-count').textContent = periods.length;
+  document.getElementById('fido-row-count').textContent  = periods.length + ' periods';
+
+  // ── Build pivot: collect all unique phones in order of first appearance ───
+  const phoneOrder = [];
+  const phoneName  = {};   // phone → display name (name + phone)
+  for (const p of periods) {
+    for (const s of (p.subscribers || [])) {
+      if (!phoneName[s.phone]) {
+        phoneOrder.push(s.phone);
+        phoneName[s.phone] = s.name
+          ? `${s.name.split(' ')[0]}\n${s.phone}`
+          : s.phone;
+      }
+    }
+  }
+
+  // ── Pivot table header ─────────────────────────────────────────────
+  const head = document.getElementById('fido-pivot-head');
+  head.innerHTML = '<th>Period</th>' +
+    phoneOrder.map(ph => {
+      const [name, num] = phoneName[ph].split('\n');
+      return `<th class="text-right">${name}<br><span style="font-weight:400;font-size:.75rem;opacity:.7">${num}</span></th>`;
+    }).join('') +
+    '<th class="text-right">Total</th>';
+
+  // ── Pivot table rows ───────────────────────────────────────────────
+  const body = document.getElementById('fido-pivot-body');
+  const colTotals = Object.fromEntries(phoneOrder.map(ph => [ph, 0]));
+  let grandSum = 0;
+  let hasAnySubData = false;
+
+  for (const p of periods) {
+    const subMap = Object.fromEntries((p.subscribers || []).map(s => [s.phone, s]));
+    const rowTotal = p.grand_total ?? p.period_total;
+    const hasSubs  = (p.subscribers || []).length > 0;
+    if (hasSubs) hasAnySubData = true;
+
+    const tr = body.insertRow();
+    let cells = `<td class="fw-semi">${p.period_date || p.period_label}</td>`;
+
+    let rowSum = 0;
+    for (const ph of phoneOrder) {
+      const sub = subMap[ph];
+      if (sub && sub.subtotal != null) {
+        cells += `<td class="text-right" style="color:var(--teal)">${CAD.format(sub.subtotal)}</td>`;
+        colTotals[ph] += sub.subtotal;
+        rowSum += sub.subtotal;
+      } else {
+        cells += `<td class="text-right text-muted-sm">—</td>`;
+      }
+    }
+
+    // Use label total when no per-sub data yet
+    const displayTotal = (hasSubs && rowSum > 0) ? rowSum : rowTotal;
+    if (displayTotal != null) grandSum += displayTotal;
+    cells += `<td class="text-right fw-semi" style="color:var(--accent)">${displayTotal != null ? CAD.format(displayTotal) : '—'}</td>`;
+    tr.innerHTML = cells;
+  }
+
+  // ── Totals footer row (only when we have per-line data) ───────────────
+  if (hasAnySubData) {
+    const foot = document.getElementById('fido-pivot-foot');
+    let cells = `<td class="fw-semi">Total (all periods)</td>`;
+    for (const ph of phoneOrder)
+      cells += `<td class="text-right fw-semi" style="color:var(--teal)">${CAD.format(colTotals[ph])}</td>`;
+    cells += `<td class="text-right fw-semi" style="color:var(--accent)">${CAD.format(grandSum)}</td>`;
+    const tr = foot.insertRow();
+    tr.style.borderTop = '2px solid var(--border2)';
+    tr.innerHTML = cells;
+  }
+
+  if (!periods.length) {
+    body.innerHTML = `<tr><td colspan="${phoneOrder.length + 2}" class="text-muted-sm" style="text-align:center;padding:1.5rem">No data — run scraper</td></tr>`;
+  }
+
+  // ── Current bill charge detail cards ───────────────────────────────
+  const chargeCards = document.getElementById('fido-charge-cards');
+  const currentSubs = bill.subscribers || [];
+
+  if (currentSubs.length) {
+    const wrap = document.createElement('div');
+    wrap.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem';
+    currentSubs.forEach(sub => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-header" style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <span class="fw-semi">📱 ${sub.name}</span>
+            <div style="font-size:.75rem;opacity:.7">${sub.phone || ''}</div>
+            ${sub.plan ? `<div style="font-size:.72rem;opacity:.6;margin-top:.1rem">${sub.plan}</div>` : ''}
+          </div>
+          <span style="color:var(--teal);font-size:1.1rem;font-weight:700">${sub.subtotal != null ? CAD.format(sub.subtotal) : ''}</span>
+        </div>
+        <div style="padding:.5rem 1rem">
+          <table style="width:100%;border-collapse:collapse">
+            <tbody>
+              ${(sub.charges || []).map(c => `
+                <tr>
+                  <td style="padding:.25rem .4rem;font-size:.8rem;color:var(--text-soft)">${c.description}</td>
+                  <td style="text-align:right;font-size:.82rem;font-weight:600;padding:.25rem .4rem;
+                      color:${c.type === 'credit' ? 'var(--green)' : 'var(--text)'}">
+                    ${CAD.format(c.amount)}
+                  </td>
+                </tr>`).join('')}
+              ${sub.hst != null ? `
+              <tr style="border-top:1px solid var(--border)">
+                <td style="padding:.25rem .4rem;font-size:.78rem;opacity:.6">HST</td>
+                <td style="text-align:right;font-size:.78rem;opacity:.6;padding:.25rem .4rem">${CAD.format(sub.hst)}</td>
+              </tr>` : ''}
+            </tbody>
+          </table>
+        </div>`;
+      wrap.appendChild(card);
+    });
+    chargeCards.appendChild(wrap);
+  } else {
+    chargeCards.innerHTML = '<p class="text-muted-sm">Charge detail not yet available — run scraper to populate.</p>';
+  }
+}
+
+loadRogers();
+loadMortgages();
+loadFido();
+</script>
+</body>
+</html>
